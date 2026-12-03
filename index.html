@@ -1529,6 +1529,41 @@
       color: var(--ink);
     }
 
+    .modal-header-actions {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .btn-share-link {
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 6px 11px;
+      border-radius: 8px;
+      border: 1px solid #BFDBFE;
+      background: #EFF6FF;
+      color: #1D4ED8;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      white-space: nowrap;
+      transition: background 0.14s ease, border-color 0.14s ease, color 0.14s ease;
+    }
+
+    .btn-share-link:hover {
+      background: #DBEAFE;
+      border-color: #93C5FD;
+    }
+
+    .btn-share-link.copied {
+      background: #ECFDF5;
+      border-color: #6EE7B7;
+      color: #047857;
+    }
+
     .modal-body {
       padding: 18px 22px 22px;
       display: flex;
@@ -2320,7 +2355,10 @@
             <div class="modal-office" id="modal-cand-office">—</div>
           </div>
         </div>
-        <button type="button" class="modal-close-btn" id="modal-close-btn" aria-label="關閉視窗">&times;</button>
+        <div class="modal-header-actions">
+          <button type="button" class="btn-share-link" id="modal-share-btn" title="複製此候選人的專屬分享連結">&#128279; 複製分享連結</button>
+          <button type="button" class="modal-close-btn" id="modal-close-btn" aria-label="關閉視窗">&times;</button>
+        </div>
       </div>
       <div class="modal-body" id="modal-body-content"></div>
       <div class="modal-footer">
@@ -18113,6 +18151,8 @@
         profileData: { fetched_at: null, official_lookup_url: "https://sunshine.cy.gov.tw/", attribution: "", featured_councilors: {}, profiles: {} },
         mapData: null,
         cDistrictFilter: "all",
+        currentModalCandidate: null,
+        shareFeedbackTimer: null,
         // Councilor state
         cData: null,
         cRegions: [],
@@ -18305,7 +18345,7 @@
         return byName;
       }
 
-      function openCandidateModal(name) {
+      function openCandidateModal(name, opts) {
         if (!name) return;
         const idx = buildCandidateIndex();
         const entry = idx.get(name) || { name: name, party: "未定", office: "", district: "", votes: null, vote_pct: null, elected: false };
@@ -18550,13 +18590,172 @@
         backdrop.classList.add("open");
         backdrop.setAttribute("aria-hidden", "false");
         document.body.style.overflow = "hidden";
+
+        state.currentModalCandidate = entry.name;
+        const shareBtn = document.getElementById("modal-share-btn");
+        if (shareBtn) {
+          if (state.shareFeedbackTimer) {
+            clearTimeout(state.shareFeedbackTimer);
+            state.shareFeedbackTimer = null;
+          }
+          shareBtn.classList.remove("copied");
+          shareBtn.innerHTML = "&#128279; 複製分享連結";
+        }
+
+        if (!opts || !opts.skipUrlUpdate) {
+          const targetTab = entry.category === "councilor" ? "councilor" : state.activeTab;
+          const targetRegion = entry.region_id || (targetTab === "councilor" ? state.cSelectedId : state.selectedId);
+          syncUrlForModal(entry.name, targetTab, targetRegion);
+        }
       }
 
-      function closeCandidateModal() {
+      function closeCandidateModal(opts) {
         const backdrop = document.getElementById("candidate-modal-backdrop");
+        if (!backdrop.classList.contains("open")) return;
         backdrop.classList.remove("open");
         backdrop.setAttribute("aria-hidden", "true");
         document.body.style.overflow = "";
+        state.currentModalCandidate = null;
+        if (!opts || !opts.skipUrlUpdate) {
+          const currentRegion = state.activeTab === "councilor" ? state.cSelectedId : state.selectedId;
+          syncUrlForModal(null, state.activeTab, currentRegion);
+        }
+      }
+
+      function buildCandidateShareUrl(name) {
+        const encoded = encodeURIComponent(name);
+        if (window.location.protocol === "http:" || window.location.protocol === "https:") {
+          return window.location.origin + window.location.pathname + "?candidate=" + encoded;
+        }
+        return "https://jc1257.github.io/taiwan-2026-election/?candidate=" + encoded;
+      }
+
+      function syncUrlForModal(candidateName, tabName, regionId) {
+        const isHttp = window.location.protocol === "http:" || window.location.protocol === "https:";
+        if (isHttp && window.history && typeof window.history.replaceState === "function") {
+          try {
+            const params = new URLSearchParams(window.location.search);
+            if (candidateName) {
+              if (tabName) params.set("tab", tabName);
+              if (regionId) params.set("region", regionId);
+              params.set("candidate", candidateName);
+            } else {
+              params.delete("candidate");
+              if (tabName) params.set("tab", tabName);
+              if (regionId) params.set("region", regionId);
+            }
+            const qs = params.toString();
+            const nextUrl = window.location.pathname + (qs ? "?" + qs : "");
+            window.history.replaceState(null, "", nextUrl);
+            return;
+          } catch (err) {
+            // Fall through to hash fallback if replaceState is restricted
+          }
+        }
+        try {
+          if (candidateName) {
+            window.location.hash = "candidate=" + encodeURIComponent(candidateName);
+          } else if (window.location.hash && window.location.hash.startsWith("#candidate=")) {
+            if (window.history && typeof window.history.replaceState === "function") {
+              window.history.replaceState(null, "", window.location.pathname + window.location.search);
+            } else {
+              window.location.hash = state.activeTab || "";
+            }
+          }
+        } catch (err) {}
+      }
+
+      function copyCandidateShareLink() {
+        const name = state.currentModalCandidate;
+        if (!name) return;
+        const url = buildCandidateShareUrl(name);
+        const btn = document.getElementById("modal-share-btn");
+
+        function showCopied() {
+          if (!btn) return;
+          btn.classList.add("copied");
+          btn.textContent = "已複製連結 ✓";
+          if (state.shareFeedbackTimer) clearTimeout(state.shareFeedbackTimer);
+          state.shareFeedbackTimer = setTimeout(() => {
+            btn.classList.remove("copied");
+            btn.innerHTML = "&#128279; 複製分享連結";
+            state.shareFeedbackTimer = null;
+          }, 2000);
+        }
+
+        function fallbackCopy() {
+          try {
+            const ta = document.createElement("textarea");
+            ta.value = url;
+            ta.setAttribute("readonly", "");
+            ta.style.position = "fixed";
+            ta.style.top = "-9999px";
+            ta.style.left = "-9999px";
+            document.body.appendChild(ta);
+            ta.select();
+            document.execCommand("copy");
+            document.body.removeChild(ta);
+          } catch (err) {}
+          showCopied();
+        }
+
+        if (navigator.clipboard && typeof navigator.clipboard.writeText === "function") {
+          navigator.clipboard.writeText(url).then(showCopied).catch(fallbackCopy);
+        } else {
+          fallbackCopy();
+        }
+      }
+
+      function applyUrlRoute() {
+        let candidateName = null;
+        let tabParam = null;
+        let regionParam = null;
+
+        try {
+          const params = new URLSearchParams(window.location.search);
+          if (params.get("candidate")) candidateName = params.get("candidate").trim();
+          if (params.get("tab")) tabParam = params.get("tab").trim().toLowerCase();
+          if (params.get("region")) regionParam = params.get("region").trim().toUpperCase();
+        } catch (err) {}
+
+        const rawHash = (window.location.hash || "").replace(/^#/, "");
+        if (rawHash === "councilor" || rawHash === "mayor") {
+          if (!tabParam) tabParam = rawHash;
+        } else if (rawHash.startsWith("candidate=")) {
+          try {
+            const decoded = decodeURIComponent(rawHash.slice("candidate=".length)).trim();
+            if (decoded && !candidateName) candidateName = decoded;
+          } catch (err) {}
+        }
+
+        if (candidateName) {
+          const idx = buildCandidateIndex();
+          const entry = idx.get(candidateName);
+          const targetTab = (tabParam === "councilor" || tabParam === "mayor")
+            ? tabParam
+            : (entry && entry.category === "councilor" ? "councilor" : "mayor");
+          const targetRegion = (regionParam && CATALOG_BY_ID[regionParam])
+            ? regionParam
+            : (entry && entry.region_id && CATALOG_BY_ID[entry.region_id] ? entry.region_id : null);
+
+          switchTab(targetTab);
+          if (targetRegion) {
+            if (targetTab === "councilor") selectCouncilorRegion(targetRegion, false);
+            else selectMayorRegion(targetRegion, false);
+          }
+          openCandidateModal(candidateName, { skipUrlUpdate: true });
+          return;
+        }
+
+        // No candidate in URL: close modal if open, apply tab/region if provided
+        closeCandidateModal({ skipUrlUpdate: true });
+        if (tabParam === "councilor" || tabParam === "mayor") {
+          switchTab(tabParam);
+        }
+        if (regionParam && CATALOG_BY_ID[regionParam]) {
+          if (state.activeTab === "councilor") selectCouncilorRegion(regionParam, false);
+          else selectMayorRegion(regionParam, false);
+        }
       }
 
       function renderGlobalSearchResults(rawQuery) {
@@ -20213,7 +20412,8 @@
           }
         });
 
-        // Modal close buttons & backdrop click
+        // Modal share, close buttons & backdrop click
+        document.getElementById("modal-share-btn").addEventListener("click", copyCandidateShareLink);
         document.getElementById("modal-close-btn").addEventListener("click", closeCandidateModal);
         document.getElementById("modal-footer-close").addEventListener("click", closeCandidateModal);
         document.getElementById("candidate-modal-backdrop").addEventListener("click", (e) => {
@@ -20225,8 +20425,9 @@
         gsInput.addEventListener("focus", () => renderGlobalSearchResults(gsInput.value));
         gsInput.addEventListener("input", () => renderGlobalSearchResults(gsInput.value));
 
-        // Optional hash routing (#councilor / #mayor)
-        if (window.location.hash === "#councilor") switchTab("councilor");
+        // React to browser navigation / hash changes for deep links
+        window.addEventListener("popstate", applyUrlRoute);
+        window.addEventListener("hashchange", applyUrlRoute);
       }
 
       function parseEmbeddedJson(id) {
@@ -20282,6 +20483,7 @@
 
         renderAllMayor();
         renderAllCouncilor();
+        applyUrlRoute();
 
         // Optional HTTP fetch fallback when served over HTTP and inline payload is empty
         if (window.location.protocol !== "file:" && typeof fetch === "function") {
