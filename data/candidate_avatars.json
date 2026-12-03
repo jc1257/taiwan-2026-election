@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-02",
-  "attribution": "Portrait thumbnails sourced from Wikimedia Commons / Wikipedia and official county council public pages (kmcc.gov.tw); see per-entry source_url.",
+  "fetched_at": "2026-12-03",
+  "attribution": "Portrait thumbnails sourced from Wikimedia Commons / Wikipedia, official county council pages (kmcc.gov.tw), and 2026 CEC Election Gazette (gazette2026.taiwangogo.tw, CC BY 4.0); see per-entry source_url.",
   "avatars": {
     "蔣萬安": {
       "local_path": "assets/avatars/chiang_wan_an.jpg",
@@ -271,6 +271,161 @@
       "local_path": "assets/avatars/tsai_shui_yu.jpg",
       "source_url": "https://www.kmcc.gov.tw/8844/54357/55476/55528/",
       "license_note": "金門縣議會公開資訊 (kmcc.gov.tw)"
+    },
+    "董森堡": {
+      "local_path": "assets/avatars/kin_tung_sen_pao.webp",
+      "source_url": "https://gazette2026.taiwangogo.tw/candidate-photos/9ba94ebfced0d061f778a4e3903c8d5a4a301db95d7b97446fe04ef7d649161e.webp",
+      "license_note": "2026 選舉公報 (gazette2026.taiwangogo.tw, CC BY 4.0)"
+    },
+    "董家瑋": {
+      "local_path": "assets/avatars/kin_tung_chia_wei.webp",
+      "source_url": "https://gazette2026.taiwangogo.tw/candidate-photos/46bc9aa4ab1f1826f6bfe97333f01d0c7cf9ce4aa8ed8c36eaa5b09109ea8722.webp",
+      "license_note": "2026 選舉公報 (gazette2026.taiwangogo.tw, CC BY 4.0)"
+    },
+    "蔡其雍": {
+      "local_path": "assets/avatars/kin_tsai_chi_yung.webp",
+      "source_url": "https://gazette2026.taiwangogo.tw/candidate-photos/f82372b845a0f5b9103f82b410bdc9426b6b3265f61383a708f1664855d9b99d.webp",
+      "license_note": "2026 選舉公報 (gazette2026.taiwangogo.tw, CC BY 4.0)"
+    },
+    "莊勝騏": {
+      "local_path": "assets/avatars/kin_chuang_sheng_chi.webp",
+      "source_url": "https://gazette2026.taiwangogo.tw/candidate-photos/5ed8b41a79ad025cfdd86e96203b883d78711521ee6a3b789ada5410cbc9da6d.webp",
+      "license_note": "2026 選舉公報 (gazette2026.taiwangogo.tw, CC BY 4.0)"
+    },
+    "許大鴻": {
+      "local_path": "assets/avatars/kin_hsu_ta_hung.webp",
+      "source_url": "https://gazette2026.taiwangogo.tw/candidate-photos/c2515bee0632ce5e80feec4f9990529a7a13f29a880c59a1f4047ef4b12d6a3f.webp",
+      "license_note": "2026 選舉公報 (gazette2026.taiwangogo.tw, CC BY 4.0)"
+    },
+    "許玉仙": {
+      "local_path": "assets/avatars/kin_hsu_yu_hsien.webp",
+      "source_url": "https://gazette2026.taiwangogo.tw/candidate-photos/a5c98a8c372f8176489372d35aec3ee3f0282e51b1696df89a7d881fcff12896.webp",
+      "license_note": "2026 選舉公報 (gazette2026.taiwangogo.tw, CC BY 4.0)"
+    },
+    "唐麗輝": {
+      "local_path": "assets/avatars/kin_tang_li_hui.webp",
+      "source_url": "https://gazette2026.taiwangogo.tw/candidate-photos/8e2ada7cdbd4f4163ffc6cd565e9445106dae780f9dd3127979e8bad9b663596.webp",
+      "license_note": "2026 選舉公報 (gazette2026.taiwangogo.tw, CC BY 4.0)"
+    },
+    "陳泱瑚": {
+      "local_path": "assets/avatars/kin_chen_yang_hu.webp",
+      "source_url": "https://gazette2026.taiwangogo.tw/candidate-photos/adbae80bc23326705d2c99842c9701dbd50ab49353f230894a787170129b4e10.webp",
+      "license_note": "2026 選舉公報 (gazette2026.taiwangogo.tw, CC BY 4.0)"
+    },
+    "洪允典": {
+      "local_path": "assets/avatars/kin_hung_yun_tien.webp",
+      "source_url": "https://gazette2026.taiwangogo.tw/candidate-photos/76f4d5899104e80fbf921160264df0b2027265fc05c85a1ab7f7e39aac671911.webp",
+      "license_note": "2026 選舉公報 (gazette2026.taiwangogo.tw, CC BY 4.0)"
+    },
+    "楊霈璿": {
+      "local_path": "assets/avatars/kin_yang_pei_hsuan.webp",
+      "source_url": "https://gazette2026.taiwangogo.tw/candidate-photos/7b49d766aef44af5ba65774dcf19c4e3556801d4cdf57c7e71c5e3e5b21187be.webp",
+      "license_note": "2026 選舉公報 (gazette2026.taiwangogo.tw, CC BY 4.0)"
+    },
+    "尚文凱": {
+      "local_path": "assets/avatars/kin_shang_wen_kai.webp",
+      "source_url": "https://gazette2026.taiwangogo.tw/candidate-photos/ab68f97c532a6a844d1c8da137f79deda86e64cfa420886d331765c1173d2dd8.webp",
+      "license_note": "2026 選舉公報 (gazette2026.taiwangogo.tw, CC BY 4.0)"
+    },
+    "楊忠俊": {
+      "local_path": "assets/avatars/kin_yang_chung_chun.webp",
+      "source_url": "https://gazette2026.taiwangogo.tw/candidate-photos/22111d082f9975c92a052d701bdf9014dc0efa62c43ec37f55a6e1f2f1ea55fe.webp",
+      "license_note": "2026 選舉公報 (gazette2026.taiwangogo.tw, CC BY 4.0)"
+    },
+    "李慧艷": {
+      "local_path": "assets/avatars/kin_li_hui_yen.webp",
+      "source_url": "https://gazette2026.taiwangogo.tw/candidate-photos/12ea56adbdf402391c919c15b2824aeeb4de73bd95004037db1e6038a2280ded.webp",
+      "license_note": "2026 選舉公報 (gazette2026.taiwangogo.tw, CC BY 4.0)"
+    },
+    "倪于媃": {
+      "local_path": "assets/avatars/kin_ni_yu_jou.webp",
+      "source_url": "https://gazette2026.taiwangogo.tw/candidate-photos/a763cb174dbbd6685eb98373a90726b516a9a19604d0303f9f781eb577e2a804.webp",
+      "license_note": "2026 選舉公報 (gazette2026.taiwangogo.tw, CC BY 4.0)"
+    },
+    "黃世丞": {
+      "local_path": "assets/avatars/kin_huang_shih_cheng.webp",
+      "source_url": "https://gazette2026.taiwangogo.tw/candidate-photos/f2e2a7bdbd6b64b590dd18f1c36db9a3dfe98a57974137404afca4c307a441eb.webp",
+      "license_note": "2026 選舉公報 (gazette2026.taiwangogo.tw, CC BY 4.0)"
+    },
+    "戴德滿": {
+      "local_path": "assets/avatars/kin_tai_te_man.webp",
+      "source_url": "https://gazette2026.taiwangogo.tw/candidate-photos/c3fa9bde82a73c3ce959527487c05fc21bef1b8897d3de3c7841684d5711dc08.webp",
+      "license_note": "2026 選舉公報 (gazette2026.taiwangogo.tw, CC BY 4.0)"
+    },
+    "陳子芸": {
+      "local_path": "assets/avatars/kin_chen_tzu_yun.webp",
+      "source_url": "https://gazette2026.taiwangogo.tw/candidate-photos/3ae1b2005c94d033a8102b0a64d9c1597f2b5c39be2c16b989ff0f6aca929ff1.webp",
+      "license_note": "2026 選舉公報 (gazette2026.taiwangogo.tw, CC BY 4.0)"
+    },
+    "林鑫一": {
+      "local_path": "assets/avatars/kin_lin_hsin_yi.webp",
+      "source_url": "https://gazette2026.taiwangogo.tw/candidate-photos/844c201d7f38c6e5961d4b0831c85eb339e2d391fd71df73b68446ef12da9919.webp",
+      "license_note": "2026 選舉公報 (gazette2026.taiwangogo.tw, CC BY 4.0)"
+    },
+    "傅蒼松": {
+      "local_path": "assets/avatars/kin_fu_tsang_sung.webp",
+      "source_url": "https://gazette2026.taiwangogo.tw/candidate-photos/c69320d609dd25055c8a68fa5feec0839557f27a65f9a7e3c57885a70c537ede.webp",
+      "license_note": "2026 選舉公報 (gazette2026.taiwangogo.tw, CC BY 4.0)"
+    },
+    "陳麒翔": {
+      "local_path": "assets/avatars/kin_chen_chi_hsiang.webp",
+      "source_url": "https://gazette2026.taiwangogo.tw/candidate-photos/87dca21c5e06e0855f757aa29042eab9781106e0b151c465e79c072ab36477ed.webp",
+      "license_note": "2026 選舉公報 (gazette2026.taiwangogo.tw, CC BY 4.0)"
+    },
+    "李文益": {
+      "local_path": "assets/avatars/kin_li_wen_yi.webp",
+      "source_url": "https://gazette2026.taiwangogo.tw/candidate-photos/671823da8f363604932e982befb9303de01d14a5498fca5d08d9ba16aa532e57.webp",
+      "license_note": "2026 選舉公報 (gazette2026.taiwangogo.tw, CC BY 4.0)"
+    },
+    "陳錦偉": {
+      "local_path": "assets/avatars/kin_chen_chin_wei.webp",
+      "source_url": "https://gazette2026.taiwangogo.tw/candidate-photos/d7627b1ab3c5f51fd3ea3d6354d63667afa38aa08f420de49594e585f2a13a70.webp",
+      "license_note": "2026 選舉公報 (gazette2026.taiwangogo.tw, CC BY 4.0)"
+    },
+    "楊育菡": {
+      "local_path": "assets/avatars/kin_yang_yu_han.webp",
+      "source_url": "https://gazette2026.taiwangogo.tw/candidate-photos/17b728659b84920815cc46f5c53d05debd96766121c02fbe94b9295b938e6ce2.webp",
+      "license_note": "2026 選舉公報 (gazette2026.taiwangogo.tw, CC BY 4.0)"
+    },
+    "王秀玉": {
+      "local_path": "assets/avatars/kin_wang_hsiu_yu.webp",
+      "source_url": "https://gazette2026.taiwangogo.tw/candidate-photos/971f60939ca3e92483b66a95aa12970567af3023b540d17df889c85eeb5579d4.webp",
+      "license_note": "2026 選舉公報 (gazette2026.taiwangogo.tw, CC BY 4.0)"
+    },
+    "吳佩雯": {
+      "local_path": "assets/avatars/kin_wu_pei_wen.webp",
+      "source_url": "https://gazette2026.taiwangogo.tw/candidate-photos/e2740fa498287a9cc25c3735f5977852edfb0bf85a70f1f814f8a23aa643f74b.webp",
+      "license_note": "2026 選舉公報 (gazette2026.taiwangogo.tw, CC BY 4.0)"
+    },
+    "黃萱萱": {
+      "local_path": "assets/avatars/kin_huang_hsuan_hsuan.webp",
+      "source_url": "https://gazette2026.taiwangogo.tw/candidate-photos/42268b35eaa1778a9a5f8e3e970c14fc599e6ca9f7d3c8e8a71c15f4cecabe97.webp",
+      "license_note": "2026 選舉公報 (gazette2026.taiwangogo.tw, CC BY 4.0)"
+    },
+    "李應文": {
+      "local_path": "assets/avatars/kin_li_ying_wen.webp",
+      "source_url": "https://gazette2026.taiwangogo.tw/candidate-photos/3d2c4f8e32f055fbd2e795d11849b5ae09762010b64adec0661b73f6dba1aee6.webp",
+      "license_note": "2026 選舉公報 (gazette2026.taiwangogo.tw, CC BY 4.0)"
+    },
+    "洪毓壕": {
+      "local_path": "assets/avatars/kin_hung_yu_hao.webp",
+      "source_url": "https://gazette2026.taiwangogo.tw/candidate-photos/f17e1dc744d2c4b1e819ee2cecb1063bdd9861a431f909fcc9a7fa440ec8e989.webp",
+      "license_note": "2026 選舉公報 (gazette2026.taiwangogo.tw, CC BY 4.0)"
+    },
+    "洪若珊": {
+      "local_path": "assets/avatars/kin_hung_jo_shan.webp",
+      "source_url": "https://gazette2026.taiwangogo.tw/candidate-photos/d36b4f24910ec6a43c5325063245f64e86e7e4fb048a4a32f47b0350c237bc87.webp",
+      "license_note": "2026 選舉公報 (gazette2026.taiwangogo.tw, CC BY 4.0)"
+    },
+    "洪長享": {
+      "local_path": "assets/avatars/kin_hung_chang_hsiang.webp",
+      "source_url": "https://gazette2026.taiwangogo.tw/candidate-photos/1421b584e48c5e59bb80be8f2955327778e79d398ea3471b42caff9efc2920f4.webp",
+      "license_note": "2026 選舉公報 (gazette2026.taiwangogo.tw, CC BY 4.0)"
+    },
+    "洪和興": {
+      "local_path": "assets/avatars/kin_hung_ho_hsing.webp",
+      "source_url": "https://gazette2026.taiwangogo.tw/candidate-photos/c44c0080a9f321a0b6ed5473bf0494202be807144af8cc2e5b6cb11c9d737032.webp",
+      "license_note": "2026 選舉公報 (gazette2026.taiwangogo.tw, CC BY 4.0)"
     }
   }
 }
