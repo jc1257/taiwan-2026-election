@@ -1,0 +1,276 @@
+{
+  "fetched_at": "2026-12-02",
+  "attribution": "Portrait thumbnails sourced from Wikimedia Commons / Wikipedia and official county council public pages (kmcc.gov.tw); see per-entry source_url.",
+  "avatars": {
+    "蔣萬安": {
+      "local_path": "assets/avatars/chiang_wan_an.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E8%94%A3%E8%90%AC%E5%AE%89%E5%B8%82%E9%95%B7_%28cropped%29.jpg",
+      "license_note": "Wikimedia Commons / Wikipedia"
+    },
+    "李四川": {
+      "local_path": "assets/avatars/lee_shu_chuan.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lee_Shu-chuan_2023.jpg",
+      "license_note": "Wikimedia Commons / Wikipedia"
+    },
+    "張善政": {
+      "local_path": "assets/avatars/chang_san_cheng.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E6%A1%83%E5%9C%92%E5%B8%82%E9%95%B7%E5%BC%B5%E5%96%84%E6%94%BF.jpg",
+      "license_note": "Wikimedia Commons / Wikipedia"
+    },
+    "何欣純": {
+      "local_path": "assets/avatars/ho_hsin_chun.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E7%AC%AC%E5%8D%81%E4%B8%80%E5%B1%86%E7%AB%8B%E6%B3%95%E5%A7%94%E5%93%A1%E4%BD%95%E6%AC%A3%E7%B4%94%E8%82%96%E5%83%8F.jpg",
+      "license_note": "Wikimedia Commons / Wikipedia"
+    },
+    "陳亭妃": {
+      "local_path": "assets/avatars/chen_ting_fei.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E9%99%B3%E4%BA%AD%E5%A6%83%E5%A7%94%E5%93%A1.jpg",
+      "license_note": "Wikimedia Commons / Wikipedia"
+    },
+    "賴瑞隆": {
+      "local_path": "assets/avatars/lai_jui_lung.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E7%AB%8B%E6%B3%95%E5%A7%94%E5%93%A1%E8%B3%B4%E7%91%9E%E9%9A%86.jpg",
+      "license_note": "Wikimedia Commons / Wikipedia"
+    },
+    "謝國樑": {
+      "local_path": "assets/avatars/hsieh_kuo_liang.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E8%AC%9D%E5%9C%8B%E6%A8%91%E5%B8%82%E9%95%B7.jpg",
+      "license_note": "Wikimedia Commons / Wikipedia"
+    },
+    "高虹安": {
+      "local_path": "assets/avatars/kao_hung_an.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E6%96%B0%E7%AB%B9%E5%B8%82%E9%95%B7%E9%AB%98%E8%99%B9%E5%AE%89.jpg",
+      "license_note": "Wikimedia Commons / Wikipedia"
+    },
+    "鄭朝方": {
+      "local_path": "assets/avatars/cheng_chao_fang.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E7%AB%B9%E5%8C%97%E5%B8%82%E5%B8%82%E9%95%B7%E9%84%AD%E6%9C%9D%E6%96%B9_%28cropped%29.jpg",
+      "license_note": "Wikimedia Commons / Wikipedia"
+    },
+    "鍾東錦": {
+      "local_path": "assets/avatars/chung_tung_chin.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chung_Tung-chin.jpg",
+      "license_note": "Wikimedia Commons / Wikipedia"
+    },
+    "陳素月": {
+      "local_path": "assets/avatars/chen_su_yueh.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E7%AB%8B%E6%B3%95%E5%A7%94%E5%93%A1%E9%99%B3%E7%B4%A0%E6%9C%88.jpg",
+      "license_note": "Wikimedia Commons / Wikipedia"
+    },
+    "許淑華": {
+      "local_path": "assets/avatars/hsu_shu_hua.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%8D%97%E6%8A%95%E7%B8%A3%E9%95%B7%E8%A8%B1%E6%B7%91%E8%8F%AF.jpg",
+      "license_note": "Wikimedia Commons / Wikipedia"
+    },
+    "劉建國": {
+      "local_path": "assets/avatars/liu_chien_kuo.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Liu_Chien-Kuo_-_by_Huang_Kuan-Ju_03_%28cropped%29.JPG",
+      "license_note": "Wikimedia Commons / Wikipedia"
+    },
+    "王美惠": {
+      "local_path": "assets/avatars/wang_mei_hui.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E7%AB%8B%E6%B3%95%E5%A7%94%E5%93%A1_%E7%8E%8B%E7%BE%8E%E6%83%A0.jpg",
+      "license_note": "Wikimedia Commons / Wikipedia"
+    },
+    "蔡易餘": {
+      "local_path": "assets/avatars/tsai_yi_yu.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E7%AB%8B%E6%B3%95%E5%A7%94%E5%93%A1%E8%94%A1%E6%98%93%E9%A4%98.jpg",
+      "license_note": "Wikimedia Commons / Wikipedia"
+    },
+    "周春米": {
+      "local_path": "assets/avatars/chou_chun_mi.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%91%A8%E6%98%A5%E7%B1%B3%E7%B8%A3%E9%95%B7.jpg",
+      "license_note": "Wikimedia Commons / Wikipedia"
+    },
+    "林國漳": {
+      "local_path": "assets/avatars/lin_kuo_chang.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E6%9E%97%E5%9C%8B%E6%BC%B3%EF%BC%882025%E5%B9%B412%E6%9C%885%E6%97%A5%EF%BC%89.jpg",
+      "license_note": "Wikimedia Commons / Wikipedia"
+    },
+    "游淑貞": {
+      "local_path": "assets/avatars/yu_shu_chen.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E6%B8%B8%E6%B7%91%E8%B2%9E%EF%BC%8C2026%E5%B9%B4%E8%8A%B1%E8%93%AE%E7%B8%A3%E9%95%B7%E9%81%B8%E8%88%89%E5%80%99%E9%81%B8%E4%BA%BA%E8%82%96%E5%83%8F%E7%85%A7.jpg",
+      "license_note": "Wikimedia Commons / Wikipedia"
+    },
+    "吳秀華": {
+      "local_path": "assets/avatars/wu_hsiu_hua.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%90%B3%E7%A7%80%E8%8F%AF%E8%AD%B0%E9%95%B7.jpg",
+      "license_note": "Wikimedia Commons / Wikipedia"
+    },
+    "陳振中": {
+      "local_path": "assets/avatars/chen_chen_chung.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E6%BE%8E%E6%B9%96%E7%B8%A3%E7%AC%AC19%E5%B1%86%E8%AD%B0%E5%93%A1%EF%BC%9A%E9%99%B3%E6%8C%AF%E4%B8%AD.jpg",
+      "license_note": "Wikimedia Commons / Wikipedia"
+    },
+    "陳玉珍": {
+      "local_path": "assets/avatars/chen_yu_jen.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E9%99%B3%E7%8E%89%E7%8F%8D%E5%A7%94%E5%93%A1_2.jpg",
+      "license_note": "Wikimedia Commons / Wikipedia"
+    },
+    "王忠銘": {
+      "local_path": "assets/avatars/wang_chung_ming.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E7%8E%8B%E5%BF%A0%E9%8A%98.jpg",
+      "license_note": "Wikimedia Commons / Wikipedia"
+    },
+    "沈伯洋": {
+      "local_path": "assets/avatars/shen_po_yang.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Puma_Shen_2024.jpg",
+      "license_note": "Wikimedia Commons / Wikipedia"
+    },
+    "唐新民": {
+      "local_path": "assets/avatars/tang_hsin_min.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%94%90%E6%96%B0%E6%B0%91%E8%82%96%E5%83%8F.jpg",
+      "license_note": "Wikimedia Commons / Wikipedia"
+    },
+    "蘇巧慧": {
+      "local_path": "assets/avatars/su_chiao_hui.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E8%98%87%E5%B7%A7%E6%85%A7%E5%A7%94%E5%93%A1.jpg",
+      "license_note": "Wikimedia Commons / Wikipedia"
+    },
+    "黃世杰": {
+      "local_path": "assets/avatars/huang_shih_chieh.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E9%BB%83%E4%B8%96%E6%9D%B0%E5%B8%82%E9%95%B7_1.jpg",
+      "license_note": "Wikimedia Commons / Wikipedia"
+    },
+    "江啟臣": {
+      "local_path": "assets/avatars/chiang_chi_chen.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E6%B1%9F%E5%95%9F%E8%87%A3%E5%A7%94%E5%93%A1.jpg",
+      "license_note": "Wikimedia Commons / Wikipedia"
+    },
+    "謝龍介": {
+      "local_path": "assets/avatars/hsieh_lung_chieh.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E8%AC%9D%E9%BE%8D%E4%BB%8B%E8%82%96%E5%83%8F.jpg",
+      "license_note": "Wikimedia Commons / Wikipedia"
+    },
+    "柯志恩": {
+      "local_path": "assets/avatars/ko_chih_en.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E6%9F%AF%E5%BF%97%E6%81%A9%E8%82%96%E5%83%8F.jpg",
+      "license_note": "Wikimedia Commons / Wikipedia"
+    },
+    "童子瑋": {
+      "local_path": "assets/avatars/tung_tzu_wei.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E7%AB%A5%E5%AD%90%E7%91%8B%E8%AD%B0%E9%95%B7.jpg",
+      "license_note": "Wikimedia Commons / Wikipedia"
+    },
+    "莊競程": {
+      "local_path": "assets/avatars/chuang_ching_cheng.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E7%AB%8B%E6%B3%95%E5%A7%94%E5%93%A1%E8%8E%8A%E7%AB%B6%E7%A8%8B.jpg",
+      "license_note": "Wikimedia Commons / Wikipedia"
+    },
+    "徐欣瑩": {
+      "local_path": "assets/avatars/hsu_hsin_ying.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%BE%90%E6%AC%A3%E7%91%A9%E5%A7%94%E5%93%A1.jpg",
+      "license_note": "Wikimedia Commons / Wikipedia"
+    },
+    "陳品安": {
+      "local_path": "assets/avatars/chen_pin_an.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E9%99%B3%E5%93%81%E5%AE%89%E8%AD%B0%E5%93%A1.jpg",
+      "license_note": "Wikimedia Commons / Wikipedia"
+    },
+    "温世政": {
+      "local_path": "assets/avatars/wen_shih_cheng.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E6%BA%AB%E4%B8%96%E6%94%BF_2026_1.jpg",
+      "license_note": "Wikimedia Commons / Wikipedia"
+    },
+    "張嘉郡": {
+      "local_path": "assets/avatars/chang_chia_chun.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%BC%B5%E5%98%89%E9%83%A12024_03.jpg",
+      "license_note": "Wikimedia Commons / Wikipedia"
+    },
+    "張啓楷": {
+      "local_path": "assets/avatars/chang_chi_kai.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%BC%B5%E5%95%93%E6%A5%B7%E8%82%96%E5%83%8F.jpg",
+      "license_note": "Wikimedia Commons / Wikipedia"
+    },
+    "黃宏成台灣阿成世界偉人財神總統": {
+      "local_path": "assets/avatars/huang_hung_cheng.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E9%BB%83%E5%AE%8F%E6%88%90%E5%8F%B0%E7%81%A3%E9%98%BF%E6%88%90%E4%B8%96%E7%95%8C%E5%81%89%E4%BA%BA%E8%B2%A1%E7%A5%9E%E7%B8%BD%E7%B5%B12026%E5%8F%83%E9%81%B8%E5%98%89%E7%BE%A9%E5%B8%82%E9%95%B7.jpg",
+      "license_note": "Wikimedia Commons / Wikipedia"
+    },
+    "蘇清泉": {
+      "local_path": "assets/avatars/su_ching_chuan.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E8%98%87%E6%B8%85%E6%B3%89%E8%82%96%E5%83%8F.jpg",
+      "license_note": "Wikimedia Commons / Wikipedia"
+    },
+    "吳宗憲": {
+      "local_path": "assets/avatars/wu_tsung_hsien.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%90%B3%E5%AE%97%E6%86%B2%E8%82%96%E5%83%8F.jpg",
+      "license_note": "Wikimedia Commons / Wikipedia"
+    },
+    "張峻": {
+      "local_path": "assets/avatars/chang_chun.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E8%8A%B1%E8%93%AE%E7%B8%A3%E8%AD%B0%E6%9C%83%E5%BC%B5%E5%B3%BB%E8%AD%B0%E9%95%B7.jpg",
+      "license_note": "Wikimedia Commons / Wikipedia"
+    },
+    "魏嘉賢": {
+      "local_path": "assets/avatars/wei_chia_hsien.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E9%AD%8F%E5%98%89%E8%B3%A2%E8%AD%B0%E5%93%A1.jpg",
+      "license_note": "Wikimedia Commons / Wikipedia"
+    },
+    "陳瑩": {
+      "local_path": "assets/avatars/chen_ying.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E9%99%B3%E7%91%A9%E5%A7%94%E5%93%A1_1.jpg",
+      "license_note": "Wikimedia Commons / Wikipedia"
+    },
+    "吳淑瑾": {
+      "local_path": "assets/avatars/wu_shu_chin.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2026_11_08_%E5%90%B3%E6%B7%91%E7%91%BE.jpg",
+      "license_note": "Wikimedia Commons / Wikipedia"
+    },
+    "葉竹林": {
+      "local_path": "assets/avatars/yeh_chu_lin.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2018_%E8%91%89%E7%AB%B9%E6%9E%97.jpg",
+      "license_note": "Wikimedia Commons / Wikipedia"
+    },
+    "陳世軒": {
+      "local_path": "assets/avatars/chen_shih_hsuan.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E9%99%B3%E4%B8%96%E8%BB%92%E8%AD%B0%E5%93%A1.jpg",
+      "license_note": "Wikimedia Commons / Wikipedia"
+    },
+    "戴瑋姍": {
+      "local_path": "assets/avatars/tai_wei_shan.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E6%88%B4%E7%91%8B%E5%A7%8D.jpg",
+      "license_note": "Wikimedia Commons / Wikipedia"
+    },
+    "卓冠廷": {
+      "local_path": "assets/avatars/cho_kuan_ting.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%8D%93%E5%86%A0%E5%BB%B7.jpg",
+      "license_note": "Wikimedia Commons / Wikipedia"
+    },
+    "苗博雅": {
+      "local_path": "assets/avatars/miao_po_ya.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E8%8B%97%E5%8D%9A%E9%9B%85%E8%AD%B0%E5%93%A1_1.jpg",
+      "license_note": "Wikimedia Commons / Wikipedia"
+    },
+    "黃瀞瑩": {
+      "local_path": "assets/avatars/huang_ching_ying.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E9%BB%83%E7%80%9E%E7%91%A9_%28cropped%29.jpg",
+      "license_note": "Wikimedia Commons / Wikipedia"
+    },
+    "游淑慧": {
+      "local_path": "assets/avatars/yu_shu_hui.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E6%B8%B8%E6%B7%91%E6%85%A7%E8%AD%B0%E5%93%A1.jpg",
+      "license_note": "Wikimedia Commons / Wikipedia"
+    },
+    "戴錫欽": {
+      "local_path": "assets/avatars/tai_hsi_chin.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E6%88%B4%E9%8C%AB%E6%AC%BD_%28cropped%29.jpg",
+      "license_note": "Wikimedia Commons / Wikipedia"
+    },
+    "周子傑": {
+      "local_path": "assets/avatars/chou_tzu_chieh.jpg",
+      "source_url": "https://www.kmcc.gov.tw/8844/54357/55476/55516/",
+      "license_note": "金門縣議會公開資訊 (kmcc.gov.tw)"
+    },
+    "王國代": {
+      "local_path": "assets/avatars/wang_kuo_tai.jpg",
+      "source_url": "https://www.kmcc.gov.tw/8844/54357/55476/55525/",
+      "license_note": "金門縣議會公開資訊 (kmcc.gov.tw)"
+    },
+    "蔡水游": {
+      "local_path": "assets/avatars/tsai_shui_yu.jpg",
+      "source_url": "https://www.kmcc.gov.tw/8844/54357/55476/55528/",
+      "license_note": "金門縣議會公開資訊 (kmcc.gov.tw)"
+    }
+  }
+}

@@ -1,0 +1,970 @@
+{
+  "election_name": "2026年中華民國地方公職人員選舉（縣市長）",
+  "election_date": "2026-11-28",
+  "source": "中央選舉委員會 (CEC)",
+  "source_urls": [
+    "https://vote2026.cec.gov.tw/",
+    "https://vote.cec.gov.tw/",
+    "https://db.cec.gov.tw/",
+    "https://www.cec.gov.tw/",
+    "https://www.cna.com.tw/",
+    "https://www.rti.org.tw/",
+    "https://zh.wikipedia.org/wiki/2026%E5%B9%B4%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E7%9B%B4%E8%BD%84%E5%B8%82%E9%95%B7%E5%8F%8A%E7%B8%A3%E5%B8%82%E9%95%B7%E9%81%B8%E8%88%89"
+  ],
+  "fetched_at": "2026-11-30",
+  "summary": {
+    "total_regions": 22,
+    "party_seats": {
+      "國民黨": 11,
+      "民進黨": 10,
+      "民眾黨": 0,
+      "無黨籍": 1,
+      "其他": 0
+    },
+    "total_valid_votes": 12556956,
+    "overall_turnout_pct": 65.03
+  },
+  "regions": [
+    {
+      "id": "TPE",
+      "name_zh": "臺北市",
+      "name_en": "Taipei City",
+      "tier": "直轄市",
+      "region_group": "北部",
+      "winner": {
+        "name": "蔣萬安",
+        "party": "國民黨",
+        "votes": 781312,
+        "vote_pct": 53.72
+      },
+      "turnout_pct": 72.14,
+      "candidates": [
+        {
+          "name": "蔣萬安",
+          "party": "國民黨",
+          "votes": 781312,
+          "vote_pct": 53.72,
+          "elected": true
+        },
+        {
+          "name": "沈伯洋",
+          "party": "民進黨",
+          "votes": 664586,
+          "vote_pct": 45.69,
+          "elected": false
+        },
+        {
+          "name": "唐新民",
+          "party": "三勢團結促進聯盟",
+          "votes": 2911,
+          "vote_pct": 0.2,
+          "elected": false
+        },
+        {
+          "name": "郭璽",
+          "party": "台灣麻將最大黨",
+          "votes": 2547,
+          "vote_pct": 0.18,
+          "elected": false
+        },
+        {
+          "name": "蕭文乾",
+          "party": "臺灣SoR無法黨",
+          "votes": 2017,
+          "vote_pct": 0.14,
+          "elected": false
+        },
+        {
+          "name": "林志成",
+          "party": "無黨籍",
+          "votes": 1035,
+          "vote_pct": 0.07,
+          "elected": false
+        }
+      ],
+      "source_note": "CEC最終計票統計（全部投開票所完成）；投票率來源：中央社/維基百科引述中選會統計。"
+    },
+    {
+      "id": "NWT",
+      "name_zh": "新北市",
+      "name_en": "New Taipei City",
+      "tier": "直轄市",
+      "region_group": "北部",
+      "winner": {
+        "name": "李四川",
+        "party": "國民黨",
+        "votes": 1120555,
+        "vote_pct": 51.21
+      },
+      "turnout_pct": 64.31,
+      "candidates": [
+        {
+          "name": "李四川",
+          "party": "國民黨",
+          "votes": 1120555,
+          "vote_pct": 51.21,
+          "elected": true
+        },
+        {
+          "name": "蘇巧慧",
+          "party": "民進黨",
+          "votes": 1055630,
+          "vote_pct": 48.25,
+          "elected": false
+        },
+        {
+          "name": "蘇輝湟",
+          "party": "無黨籍",
+          "votes": 11833,
+          "vote_pct": 0.54,
+          "elected": false
+        }
+      ],
+      "source_note": "CEC最終計票統計；選舉人數3,434,625、投票數2,208,656、有效票2,188,018、投票率64.31%。"
+    },
+    {
+      "id": "TAO",
+      "name_zh": "桃園市",
+      "name_en": "Taoyuan City",
+      "tier": "直轄市",
+      "region_group": "北部",
+      "winner": {
+        "name": "張善政",
+        "party": "國民黨",
+        "votes": 647498,
+        "vote_pct": 55.68
+      },
+      "turnout_pct": 60.43,
+      "candidates": [
+        {
+          "name": "張善政",
+          "party": "國民黨",
+          "votes": 647498,
+          "vote_pct": 55.68,
+          "elected": true
+        },
+        {
+          "name": "黃世杰",
+          "party": "民進黨",
+          "votes": 515453,
+          "vote_pct": 44.32,
+          "elected": false
+        }
+      ],
+      "source_note": "CEC最終計票統計；選舉人數1,943,537、有效票1,162,951、投票率60.43%。"
+    },
+    {
+      "id": "TXG",
+      "name_zh": "臺中市",
+      "name_en": "Taichung City",
+      "tier": "直轄市",
+      "region_group": "中部",
+      "winner": {
+        "name": "何欣純",
+        "party": "民進黨",
+        "votes": 776310,
+        "vote_pct": 50.68
+      },
+      "turnout_pct": 65.05,
+      "candidates": [
+        {
+          "name": "何欣純",
+          "party": "民進黨",
+          "votes": 776310,
+          "vote_pct": 50.68,
+          "elected": true
+        },
+        {
+          "name": "江啟臣",
+          "party": "國民黨",
+          "votes": 741231,
+          "vote_pct": 48.39,
+          "elected": false
+        },
+        {
+          "name": "洪麗華",
+          "party": "司法正義黨",
+          "votes": 14113,
+          "vote_pct": 0.92,
+          "elected": false
+        }
+      ],
+      "source_note": "CEC最終計票統計；選舉人數2,376,502、投票數1,545,945、有效票1,531,654、投票率65.05%。"
+    },
+    {
+      "id": "TNN",
+      "name_zh": "臺南市",
+      "name_en": "Tainan City",
+      "tier": "直轄市",
+      "region_group": "南部",
+      "winner": {
+        "name": "陳亭妃",
+        "party": "民進黨",
+        "votes": 521419,
+        "vote_pct": 52.49
+      },
+      "turnout_pct": 64.2,
+      "candidates": [
+        {
+          "name": "陳亭妃",
+          "party": "民進黨",
+          "votes": 521419,
+          "vote_pct": 52.49,
+          "elected": true
+        },
+        {
+          "name": "謝龍介",
+          "party": "國民黨",
+          "votes": 444098,
+          "vote_pct": 44.7,
+          "elected": false
+        },
+        {
+          "name": "葉人文",
+          "party": "無黨籍",
+          "votes": 22664,
+          "vote_pct": 2.28,
+          "elected": false
+        },
+        {
+          "name": "蕭燐洪",
+          "party": "臺灣SoR無法黨",
+          "votes": 5260,
+          "vote_pct": 0.53,
+          "elected": false
+        }
+      ],
+      "source_note": "CEC最終計票統計；選舉人數1,568,248、投票數1,006,880、有效票993,441、投票率64.20%。"
+    },
+    {
+      "id": "KHH",
+      "name_zh": "高雄市",
+      "name_en": "Kaohsiung City",
+      "tier": "直轄市",
+      "region_group": "南部",
+      "winner": {
+        "name": "賴瑞隆",
+        "party": "民進黨",
+        "votes": 774882,
+        "vote_pct": 52.9
+      },
+      "turnout_pct": 64.33,
+      "candidates": [
+        {
+          "name": "賴瑞隆",
+          "party": "民進黨",
+          "votes": 774882,
+          "vote_pct": 52.9,
+          "elected": true
+        },
+        {
+          "name": "柯志恩",
+          "party": "國民黨",
+          "votes": 670728,
+          "vote_pct": 45.79,
+          "elected": false
+        },
+        {
+          "name": "張靜",
+          "party": "司法改革黨",
+          "votes": 7245,
+          "vote_pct": 0.49,
+          "elected": false
+        },
+        {
+          "name": "洪方隆",
+          "party": "無黨籍",
+          "votes": 6452,
+          "vote_pct": 0.44,
+          "elected": false
+        },
+        {
+          "name": "王肇民",
+          "party": "無黨籍",
+          "votes": 5564,
+          "vote_pct": 0.38,
+          "elected": false
+        }
+      ],
+      "source_note": "CEC最終計票統計；選舉人數2,307,917、有效票1,464,871、投票率64.33%（商業周刊引述中選會統計）。"
+    },
+    {
+      "id": "KEE",
+      "name_zh": "基隆市",
+      "name_en": "Keelung City",
+      "tier": "市",
+      "region_group": "北部",
+      "winner": {
+        "name": "謝國樑",
+        "party": "國民黨",
+        "votes": 99915,
+        "vote_pct": 51.26
+      },
+      "turnout_pct": 63.38,
+      "candidates": [
+        {
+          "name": "謝國樑",
+          "party": "國民黨",
+          "votes": 99915,
+          "vote_pct": 51.26,
+          "elected": true
+        },
+        {
+          "name": "童子瑋",
+          "party": "民進黨",
+          "votes": 92790,
+          "vote_pct": 47.61,
+          "elected": false
+        },
+        {
+          "name": "魏造文",
+          "party": "無黨籍",
+          "votes": 2200,
+          "vote_pct": 1.13,
+          "elected": false
+        }
+      ],
+      "source_note": "CEC最終計票統計；投票率63.38%。"
+    },
+    {
+      "id": "HSZ",
+      "name_zh": "新竹市",
+      "name_en": "Hsinchu City",
+      "tier": "市",
+      "region_group": "北部",
+      "winner": {
+        "name": "高虹安",
+        "party": "無黨籍",
+        "votes": 129159,
+        "vote_pct": 57.44
+      },
+      "turnout_pct": 62.51,
+      "candidates": [
+        {
+          "name": "高虹安",
+          "party": "無黨籍",
+          "votes": 129159,
+          "vote_pct": 57.44,
+          "elected": true
+        },
+        {
+          "name": "莊競程",
+          "party": "民進黨",
+          "votes": 89261,
+          "vote_pct": 39.7,
+          "elected": false
+        },
+        {
+          "name": "何志勇",
+          "party": "無黨籍",
+          "votes": 6422,
+          "vote_pct": 2.86,
+          "elected": false
+        }
+      ],
+      "source_note": "CEC最終計票統計；選舉人數363,638、投票數227,292、有效票224,842、無效票2,450、投票率62.51%。"
+    },
+    {
+      "id": "HSQ",
+      "name_zh": "新竹縣",
+      "name_en": "Hsinchu County",
+      "tier": "縣",
+      "region_group": "北部",
+      "winner": {
+        "name": "鄭朝方",
+        "party": "民進黨",
+        "votes": 174384,
+        "vote_pct": 57.35
+      },
+      "turnout_pct": 64.69,
+      "candidates": [
+        {
+          "name": "鄭朝方",
+          "party": "民進黨",
+          "votes": 174384,
+          "vote_pct": 57.35,
+          "elected": true
+        },
+        {
+          "name": "徐欣瑩",
+          "party": "國民黨",
+          "votes": 122785,
+          "vote_pct": 40.38,
+          "elected": false
+        },
+        {
+          "name": "朱定瑀",
+          "party": "無黨籍",
+          "votes": 6888,
+          "vote_pct": 2.27,
+          "elected": false
+        }
+      ],
+      "source_note": "CEC最終計票統計（有效票304,057）；投票率64.69%。"
+    },
+    {
+      "id": "MIA",
+      "name_zh": "苗栗縣",
+      "name_en": "Miaoli County",
+      "tier": "縣",
+      "region_group": "中部",
+      "winner": {
+        "name": "鍾東錦",
+        "party": "國民黨",
+        "votes": 176917,
+        "vote_pct": 62.21
+      },
+      "turnout_pct": 65.02,
+      "candidates": [
+        {
+          "name": "鍾東錦",
+          "party": "國民黨",
+          "votes": 176917,
+          "vote_pct": 62.21,
+          "elected": true
+        },
+        {
+          "name": "陳品安",
+          "party": "民進黨",
+          "votes": 107461,
+          "vote_pct": 37.79,
+          "elected": false
+        }
+      ],
+      "source_note": "CEC最終計票統計；投票率65.02%。"
+    },
+    {
+      "id": "CHA",
+      "name_zh": "彰化縣",
+      "name_en": "Changhua County",
+      "tier": "縣",
+      "region_group": "中部",
+      "winner": {
+        "name": "陳素月",
+        "party": "民進黨",
+        "votes": 300929,
+        "vote_pct": 46.24
+      },
+      "turnout_pct": 65.89,
+      "candidates": [
+        {
+          "name": "陳素月",
+          "party": "民進黨",
+          "votes": 300929,
+          "vote_pct": 46.24,
+          "elected": true
+        },
+        {
+          "name": "魏平政",
+          "party": "國民黨",
+          "votes": 265486,
+          "vote_pct": 40.79,
+          "elected": false
+        },
+        {
+          "name": "邱建富",
+          "party": "無黨籍",
+          "votes": 75633,
+          "vote_pct": 11.62,
+          "elected": false
+        },
+        {
+          "name": "陳重嘉",
+          "party": "無黨籍",
+          "votes": 8785,
+          "vote_pct": 1.35,
+          "elected": false
+        }
+      ],
+      "source_note": "CEC最終計票統計（1,087/1,087投開票所）；選舉人數1,013,875、投票數668,039、有效票650,833、投票率65.89%。"
+    },
+    {
+      "id": "NAN",
+      "name_zh": "南投縣",
+      "name_en": "Nantou County",
+      "tier": "縣",
+      "region_group": "中部",
+      "winner": {
+        "name": "許淑華",
+        "party": "國民黨",
+        "votes": 169905,
+        "vote_pct": 62.5
+      },
+      "turnout_pct": 69.14,
+      "candidates": [
+        {
+          "name": "許淑華",
+          "party": "國民黨",
+          "votes": 169905,
+          "vote_pct": 62.5,
+          "elected": true
+        },
+        {
+          "name": "温世政",
+          "party": "民進黨",
+          "votes": 101958,
+          "vote_pct": 37.5,
+          "elected": false
+        }
+      ],
+      "source_note": "CEC最終計票統計（496/496投開票所）；選舉人數400,204、投票數276,683、有效票271,863、投票率69.14%。"
+    },
+    {
+      "id": "YUN",
+      "name_zh": "雲林縣",
+      "name_en": "Yunlin County",
+      "tier": "縣",
+      "region_group": "中部",
+      "winner": {
+        "name": "劉建國",
+        "party": "民進黨",
+        "votes": 178357,
+        "vote_pct": 49.21
+      },
+      "turnout_pct": 67.31,
+      "candidates": [
+        {
+          "name": "劉建國",
+          "party": "民進黨",
+          "votes": 178357,
+          "vote_pct": 49.21,
+          "elected": true
+        },
+        {
+          "name": "張嘉郡",
+          "party": "國民黨",
+          "votes": 178184,
+          "vote_pct": 49.16,
+          "elected": false
+        },
+        {
+          "name": "吳炳輝",
+          "party": "無黨籍",
+          "votes": 3103,
+          "vote_pct": 0.86,
+          "elected": false
+        },
+        {
+          "name": "林佳瑜",
+          "party": "無黨籍",
+          "votes": 2829,
+          "vote_pct": 0.78,
+          "elected": false
+        }
+      ],
+      "source_note": "CEC最終計票統計（638/638投開票所）；選舉人數551,747、投票數371,358、有效票362,473、投票率67.31%。註：前二名差距173票，次高票陣營表示將聲請驗票，最終以中選會正式公告為準。"
+    },
+    {
+      "id": "CYI",
+      "name_zh": "嘉義市",
+      "name_en": "Chiayi City",
+      "tier": "市",
+      "region_group": "南部",
+      "winner": {
+        "name": "王美惠",
+        "party": "民進黨",
+        "votes": 69815,
+        "vote_pct": 53.28
+      },
+      "turnout_pct": 61.41,
+      "candidates": [
+        {
+          "name": "王美惠",
+          "party": "民進黨",
+          "votes": 69815,
+          "vote_pct": 53.28,
+          "elected": true
+        },
+        {
+          "name": "張啓楷",
+          "party": "民眾黨",
+          "votes": 55364,
+          "vote_pct": 42.25,
+          "elected": false
+        },
+        {
+          "name": "黃宏成台灣阿成世界偉人財神總統",
+          "party": "無黨籍",
+          "votes": 3175,
+          "vote_pct": 2.42,
+          "elected": false
+        },
+        {
+          "name": "陳愷璜",
+          "party": "無黨籍",
+          "votes": 2240,
+          "vote_pct": 1.71,
+          "elected": false
+        },
+        {
+          "name": "王義成",
+          "party": "無黨籍",
+          "votes": 440,
+          "vote_pct": 0.34,
+          "elected": false
+        }
+      ],
+      "source_note": "CEC最終計票統計（221/221投開票所）；選舉人數217,540、投票數133,582、有效票131,034、投票率61.41%。"
+    },
+    {
+      "id": "CYQ",
+      "name_zh": "嘉義縣",
+      "name_en": "Chiayi County",
+      "tier": "縣",
+      "region_group": "南部",
+      "winner": {
+        "name": "蔡易餘",
+        "party": "民進黨",
+        "votes": 149040,
+        "vote_pct": 55.87
+      },
+      "turnout_pct": 66.58,
+      "candidates": [
+        {
+          "name": "蔡易餘",
+          "party": "民進黨",
+          "votes": 149040,
+          "vote_pct": 55.87,
+          "elected": true
+        },
+        {
+          "name": "吳品叡",
+          "party": "無黨籍",
+          "votes": 117743,
+          "vote_pct": 44.13,
+          "elected": false
+        }
+      ],
+      "source_note": "CEC最終計票統計；投票率66.58%。"
+    },
+    {
+      "id": "PIF",
+      "name_zh": "屏東縣",
+      "name_en": "Pingtung County",
+      "tier": "縣",
+      "region_group": "南部",
+      "winner": {
+        "name": "周春米",
+        "party": "民進黨",
+        "votes": 271019,
+        "vote_pct": 61.46
+      },
+      "turnout_pct": 67.44,
+      "candidates": [
+        {
+          "name": "周春米",
+          "party": "民進黨",
+          "votes": 271019,
+          "vote_pct": 61.46,
+          "elected": true
+        },
+        {
+          "name": "蘇清泉",
+          "party": "國民黨",
+          "votes": 169953,
+          "vote_pct": 38.54,
+          "elected": false
+        }
+      ],
+      "source_note": "CEC最終計票統計；投票率67.44%。"
+    },
+    {
+      "id": "ILA",
+      "name_zh": "宜蘭縣",
+      "name_en": "Yilan County",
+      "tier": "縣",
+      "region_group": "北部",
+      "winner": {
+        "name": "林國漳",
+        "party": "民進黨",
+        "votes": 131828,
+        "vote_pct": 53.74
+      },
+      "turnout_pct": 65.67,
+      "candidates": [
+        {
+          "name": "林國漳",
+          "party": "民進黨",
+          "votes": 131828,
+          "vote_pct": 53.74,
+          "elected": true
+        },
+        {
+          "name": "吳宗憲",
+          "party": "國民黨",
+          "votes": 108735,
+          "vote_pct": 44.33,
+          "elected": false
+        },
+        {
+          "name": "楊鉯婷",
+          "party": "無黨籍",
+          "votes": 2278,
+          "vote_pct": 0.93,
+          "elected": false
+        },
+        {
+          "name": "陳宏毅",
+          "party": "無黨籍",
+          "votes": 1570,
+          "vote_pct": 0.64,
+          "elected": false
+        },
+        {
+          "name": "劉燦輝",
+          "party": "無黨籍",
+          "votes": 877,
+          "vote_pct": 0.36,
+          "elected": false
+        }
+      ],
+      "source_note": "CEC最終計票統計；投票率65.67%。"
+    },
+    {
+      "id": "HUA",
+      "name_zh": "花蓮縣",
+      "name_en": "Hualien County",
+      "tier": "縣",
+      "region_group": "東部",
+      "winner": {
+        "name": "游淑貞",
+        "party": "國民黨",
+        "votes": 63013,
+        "vote_pct": 37.66
+      },
+      "turnout_pct": 64.26,
+      "candidates": [
+        {
+          "name": "游淑貞",
+          "party": "國民黨",
+          "votes": 63013,
+          "vote_pct": 37.66,
+          "elected": true
+        },
+        {
+          "name": "張峻",
+          "party": "無黨籍",
+          "votes": 62656,
+          "vote_pct": 37.45,
+          "elected": false
+        },
+        {
+          "name": "魏嘉賢",
+          "party": "無黨籍",
+          "votes": 41013,
+          "vote_pct": 24.51,
+          "elected": false
+        },
+        {
+          "name": "羅佩秦",
+          "party": "台灣工黨",
+          "votes": 620,
+          "vote_pct": 0.37,
+          "elected": false
+        }
+      ],
+      "source_note": "CEC最終計票統計；投票率64.26%。註：前二名差距357票，次高票候選人表示將聲請驗票，最終以中選會正式公告為準。"
+    },
+    {
+      "id": "TTT",
+      "name_zh": "臺東縣",
+      "name_en": "Taitung County",
+      "tier": "縣",
+      "region_group": "東部",
+      "winner": {
+        "name": "吳秀華",
+        "party": "國民黨",
+        "votes": 68845,
+        "vote_pct": 61.35
+      },
+      "turnout_pct": 65.05,
+      "candidates": [
+        {
+          "name": "吳秀華",
+          "party": "國民黨",
+          "votes": 68845,
+          "vote_pct": 61.35,
+          "elected": true
+        },
+        {
+          "name": "陳瑩",
+          "party": "民進黨",
+          "votes": 40832,
+          "vote_pct": 36.39,
+          "elected": false
+        },
+        {
+          "name": "李吳穎智",
+          "party": "無黨籍",
+          "votes": 1374,
+          "vote_pct": 1.22,
+          "elected": false
+        },
+        {
+          "name": "王志偉",
+          "party": "無黨籍",
+          "votes": 1162,
+          "vote_pct": 1.04,
+          "elected": false
+        }
+      ],
+      "source_note": "CEC及臺東縣選委會最終計票統計；投票率65.05%。"
+    },
+    {
+      "id": "PEN",
+      "name_zh": "澎湖縣",
+      "name_en": "Penghu County",
+      "tier": "縣",
+      "region_group": "離島",
+      "winner": {
+        "name": "陳振中",
+        "party": "國民黨",
+        "votes": 21832,
+        "vote_pct": 42.24
+      },
+      "turnout_pct": 57.08,
+      "candidates": [
+        {
+          "name": "陳振中",
+          "party": "國民黨",
+          "votes": 21832,
+          "vote_pct": 42.24,
+          "elected": true
+        },
+        {
+          "name": "吳淑瑾",
+          "party": "民進黨",
+          "votes": 16198,
+          "vote_pct": 31.34,
+          "elected": false
+        },
+        {
+          "name": "葉竹林",
+          "party": "無黨籍",
+          "votes": 10313,
+          "vote_pct": 19.95,
+          "elected": false
+        },
+        {
+          "name": "許智富",
+          "party": "無黨籍",
+          "votes": 2106,
+          "vote_pct": 4.07,
+          "elected": false
+        },
+        {
+          "name": "周倪安",
+          "party": "台灣團結聯盟",
+          "votes": 790,
+          "vote_pct": 1.53,
+          "elected": false
+        },
+        {
+          "name": "陳盡川",
+          "party": "無黨籍",
+          "votes": 449,
+          "vote_pct": 0.87,
+          "elected": false
+        }
+      ],
+      "source_note": "CEC最終計票統計（121/121投開票所）；投票數52,691、有效票51,688、無效票1,003、投票率57.08%。"
+    },
+    {
+      "id": "KIN",
+      "name_zh": "金門縣",
+      "name_en": "Kinmen County",
+      "tier": "縣",
+      "region_group": "離島",
+      "winner": {
+        "name": "陳玉珍",
+        "party": "國民黨",
+        "votes": 28750,
+        "vote_pct": 63.5
+      },
+      "turnout_pct": 38.6,
+      "candidates": [
+        {
+          "name": "陳玉珍",
+          "party": "國民黨",
+          "votes": 28750,
+          "vote_pct": 63.5,
+          "elected": true
+        },
+        {
+          "name": "李文良",
+          "party": "無黨籍",
+          "votes": 13253,
+          "vote_pct": 29.27,
+          "elected": false
+        },
+        {
+          "name": "張國威",
+          "party": "無黨籍",
+          "votes": 1040,
+          "vote_pct": 2.3,
+          "elected": false
+        },
+        {
+          "name": "梁文韜",
+          "party": "無黨籍",
+          "votes": 763,
+          "vote_pct": 1.69,
+          "elected": false
+        },
+        {
+          "name": "黃世團",
+          "party": "無黨籍",
+          "votes": 720,
+          "vote_pct": 1.59,
+          "elected": false
+        },
+        {
+          "name": "洪和成",
+          "party": "無黨籍",
+          "votes": 606,
+          "vote_pct": 1.34,
+          "elected": false
+        },
+        {
+          "name": "張火木",
+          "party": "無黨籍",
+          "votes": 145,
+          "vote_pct": 0.32,
+          "elected": false
+        }
+      ],
+      "source_note": "CEC及金門縣選委會最終計票統計；選舉人數121,150、投票數46,761、有效票45,277、無效票1,484、投票率38.60%。"
+    },
+    {
+      "id": "LIE",
+      "name_zh": "連江縣",
+      "name_en": "Lienchiang County",
+      "tier": "縣",
+      "region_group": "離島",
+      "winner": {
+        "name": "王忠銘",
+        "party": "國民黨",
+        "votes": 4494,
+        "vote_pct": 58.33
+      },
+      "turnout_pct": 67.87,
+      "candidates": [
+        {
+          "name": "王忠銘",
+          "party": "國民黨",
+          "votes": 4494,
+          "vote_pct": 58.33,
+          "elected": true
+        },
+        {
+          "name": "曹爾元",
+          "party": "無黨籍",
+          "votes": 3211,
+          "vote_pct": 41.67,
+          "elected": false
+        }
+      ],
+      "source_note": "CEC最終計票統計；選舉人數11,679、投票數7,926、有效票7,705、無效票221、投票率67.87%。"
+    }
+  ]
+}

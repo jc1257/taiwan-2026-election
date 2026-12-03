@@ -1,0 +1,415 @@
+{
+  "election_name": "2026年中華民國地方公職人員選舉（直轄市及縣市議員）",
+  "election_date": "2026-11-28",
+  "source": "中央選舉委員會 (CEC)",
+  "source_urls": [
+    "https://vote2026.cec.gov.tw/",
+    "https://vote.cec.gov.tw/",
+    "https://db.cec.gov.tw/",
+    "https://www.cec.gov.tw/",
+    "https://www.cna.com.tw/",
+    "https://zh.wikipedia.org/wiki/2026%E5%B9%B4%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E7%9B%B4%E8%BD%84%E5%B8%82%E8%AD%B0%E5%93%A1%E5%8F%8A%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1%E9%81%B8%E8%88%89"
+  ],
+  "fetched_at": "2026-11-30",
+  "summary": {
+    "total_regions": 22,
+    "total_seats": 919,
+    "party_seats": {
+      "國民黨": 344,
+      "民進黨": 309,
+      "民眾黨": 34,
+      "無黨籍": 220,
+      "其他": 12
+    }
+  },
+  "regions": [
+    {
+      "id": "TPE",
+      "name_zh": "臺北市",
+      "tier": "直轄市",
+      "region_group": "北部",
+      "total_seats": 61,
+      "largest_party": "國民黨",
+      "party_seats": {
+        "國民黨": 28,
+        "民進黨": 23,
+        "民眾黨": 6,
+        "無黨籍": 2,
+        "其他": 2
+      },
+      "other_parties_detail": {
+        "新黨": 1,
+        "社會民主黨": 1
+      },
+      "source_note": "CEC最終計票統計（應選61席，過半31席，各黨均未過半）。"
+    },
+    {
+      "id": "NWT",
+      "name_zh": "新北市",
+      "tier": "直轄市",
+      "region_group": "北部",
+      "total_seats": 68,
+      "largest_party": "民進黨",
+      "party_seats": {
+        "國民黨": 30,
+        "民進黨": 31,
+        "民眾黨": 3,
+        "無黨籍": 4,
+        "其他": 0
+      },
+      "other_parties_detail": {},
+      "source_note": "CEC最終計票統計（應選68席，過半35席，民進黨為最大黨、與國民黨差1席）。"
+    },
+    {
+      "id": "TAO",
+      "name_zh": "桃園市",
+      "tier": "直轄市",
+      "region_group": "北部",
+      "total_seats": 65,
+      "largest_party": "國民黨",
+      "party_seats": {
+        "國民黨": 30,
+        "民進黨": 24,
+        "民眾黨": 2,
+        "無黨籍": 9,
+        "其他": 0
+      },
+      "other_parties_detail": {},
+      "source_note": "CEC最終計票統計（應選65席，較上屆增2席，過半33席）。"
+    },
+    {
+      "id": "TXG",
+      "name_zh": "臺中市",
+      "tier": "直轄市",
+      "region_group": "中部",
+      "total_seats": 65,
+      "largest_party": "民進黨",
+      "party_seats": {
+        "國民黨": 28,
+        "民進黨": 29,
+        "民眾黨": 3,
+        "無黨籍": 5,
+        "其他": 0
+      },
+      "other_parties_detail": {},
+      "source_note": "CEC最終計票統計（應選65席，過半33席，民進黨為最大黨、與國民黨差1席）。"
+    },
+    {
+      "id": "TNN",
+      "name_zh": "臺南市",
+      "tier": "直轄市",
+      "region_group": "南部",
+      "total_seats": 57,
+      "largest_party": "民進黨",
+      "party_seats": {
+        "國民黨": 15,
+        "民進黨": 26,
+        "民眾黨": 1,
+        "無黨籍": 14,
+        "其他": 1
+      },
+      "other_parties_detail": {
+        "台灣團結聯盟": 1
+      },
+      "source_note": "CEC最終計票統計（應選57席，過半29席）。"
+    },
+    {
+      "id": "KHH",
+      "name_zh": "高雄市",
+      "tier": "直轄市",
+      "region_group": "南部",
+      "total_seats": 65,
+      "largest_party": "民進黨",
+      "party_seats": {
+        "國民黨": 26,
+        "民進黨": 33,
+        "民眾黨": 0,
+        "無黨籍": 6,
+        "其他": 0
+      },
+      "other_parties_detail": {},
+      "source_note": "CEC最終計票統計（應選65席，過半33席，民進黨單獨過半）。"
+    },
+    {
+      "id": "KEE",
+      "name_zh": "基隆市",
+      "tier": "市",
+      "region_group": "北部",
+      "total_seats": 32,
+      "largest_party": "國民黨",
+      "party_seats": {
+        "國民黨": 13,
+        "民進黨": 11,
+        "民眾黨": 2,
+        "無黨籍": 5,
+        "其他": 1
+      },
+      "other_parties_detail": {
+        "親民黨": 1
+      },
+      "source_note": "CEC最終計票統計（應選32席，過半17席）。"
+    },
+    {
+      "id": "HSZ",
+      "name_zh": "新竹市",
+      "tier": "市",
+      "region_group": "北部",
+      "total_seats": 35,
+      "largest_party": "國民黨",
+      "party_seats": {
+        "國民黨": 12,
+        "民進黨": 9,
+        "民眾黨": 5,
+        "無黨籍": 6,
+        "其他": 3
+      },
+      "other_parties_detail": {
+        "時代力量": 3
+      },
+      "source_note": "CEC最終計票統計（應選35席，較上屆增1席山地原住民，過半18席）。"
+    },
+    {
+      "id": "HSQ",
+      "name_zh": "新竹縣",
+      "tier": "縣",
+      "region_group": "北部",
+      "total_seats": 37,
+      "largest_party": "國民黨",
+      "party_seats": {
+        "國民黨": 17,
+        "民進黨": 7,
+        "民眾黨": 4,
+        "無黨籍": 5,
+        "其他": 4
+      },
+      "other_parties_detail": {
+        "時代力量": 2,
+        "勞動黨": 2
+      },
+      "source_note": "CEC最終計票統計（應選37席，過半19席）。"
+    },
+    {
+      "id": "MIA",
+      "name_zh": "苗栗縣",
+      "tier": "縣",
+      "region_group": "中部",
+      "total_seats": 38,
+      "largest_party": "無黨籍",
+      "party_seats": {
+        "國民黨": 10,
+        "民進黨": 8,
+        "民眾黨": 1,
+        "無黨籍": 19,
+        "其他": 0
+      },
+      "other_parties_detail": {},
+      "source_note": "CEC最終計票統計（應選38席，過半20席，無黨籍席次最多）。"
+    },
+    {
+      "id": "CHA",
+      "name_zh": "彰化縣",
+      "tier": "縣",
+      "region_group": "中部",
+      "total_seats": 55,
+      "largest_party": "國民黨",
+      "party_seats": {
+        "國民黨": 26,
+        "民進黨": 16,
+        "民眾黨": 3,
+        "無黨籍": 10,
+        "其他": 0
+      },
+      "other_parties_detail": {},
+      "source_note": "CEC最終計票統計（應選55席，較上屆增1席山地原住民，過半28席）。"
+    },
+    {
+      "id": "NAN",
+      "name_zh": "南投縣",
+      "tier": "縣",
+      "region_group": "中部",
+      "total_seats": 37,
+      "largest_party": "無黨籍",
+      "party_seats": {
+        "國民黨": 13,
+        "民進黨": 8,
+        "民眾黨": 0,
+        "無黨籍": 16,
+        "其他": 0
+      },
+      "other_parties_detail": {},
+      "source_note": "CEC最終計票統計（應選37席，過半19席，無黨籍席次最多）。"
+    },
+    {
+      "id": "YUN",
+      "name_zh": "雲林縣",
+      "tier": "縣",
+      "region_group": "中部",
+      "total_seats": 45,
+      "largest_party": "無黨籍",
+      "party_seats": {
+        "國民黨": 8,
+        "民進黨": 13,
+        "民眾黨": 2,
+        "無黨籍": 22,
+        "其他": 0
+      },
+      "other_parties_detail": {},
+      "source_note": "CEC最終計票統計（應選45席，無黨籍席次最多）。"
+    },
+    {
+      "id": "CYI",
+      "name_zh": "嘉義市",
+      "tier": "市",
+      "region_group": "南部",
+      "total_seats": 23,
+      "largest_party": "無黨籍",
+      "party_seats": {
+        "國民黨": 8,
+        "民進黨": 6,
+        "民眾黨": 0,
+        "無黨籍": 9,
+        "其他": 0
+      },
+      "other_parties_detail": {},
+      "source_note": "CEC最終計票統計（應選23席，無黨籍席次最多）。"
+    },
+    {
+      "id": "CYQ",
+      "name_zh": "嘉義縣",
+      "tier": "縣",
+      "region_group": "南部",
+      "total_seats": 37,
+      "largest_party": "民進黨",
+      "party_seats": {
+        "國民黨": 7,
+        "民進黨": 21,
+        "民眾黨": 0,
+        "無黨籍": 9,
+        "其他": 0
+      },
+      "other_parties_detail": {},
+      "source_note": "CEC最終計票統計（應選37席，民進黨單獨過半）。"
+    },
+    {
+      "id": "PIF",
+      "name_zh": "屏東縣",
+      "tier": "縣",
+      "region_group": "南部",
+      "total_seats": 55,
+      "largest_party": "無黨籍",
+      "party_seats": {
+        "國民黨": 19,
+        "民進黨": 16,
+        "民眾黨": 0,
+        "無黨籍": 20,
+        "其他": 0
+      },
+      "other_parties_detail": {},
+      "source_note": "CEC最終計票統計（應選55席，無黨籍席次最多）。"
+    },
+    {
+      "id": "ILA",
+      "name_zh": "宜蘭縣",
+      "tier": "縣",
+      "region_group": "北部",
+      "total_seats": 34,
+      "largest_party": "民進黨",
+      "party_seats": {
+        "國民黨": 12,
+        "民進黨": 14,
+        "民眾黨": 0,
+        "無黨籍": 7,
+        "其他": 1
+      },
+      "other_parties_detail": {
+        "親民黨": 1
+      },
+      "source_note": "CEC最終計票統計（應選34席）。"
+    },
+    {
+      "id": "HUA",
+      "name_zh": "花蓮縣",
+      "tier": "縣",
+      "region_group": "東部",
+      "total_seats": 33,
+      "largest_party": "國民黨",
+      "party_seats": {
+        "國民黨": 14,
+        "民進黨": 6,
+        "民眾黨": 1,
+        "無黨籍": 12,
+        "其他": 0
+      },
+      "other_parties_detail": {},
+      "source_note": "CEC最終計票統計（應選33席）。"
+    },
+    {
+      "id": "TTT",
+      "name_zh": "臺東縣",
+      "tier": "縣",
+      "region_group": "東部",
+      "total_seats": 30,
+      "largest_party": "國民黨",
+      "party_seats": {
+        "國民黨": 17,
+        "民進黨": 3,
+        "民眾黨": 0,
+        "無黨籍": 10,
+        "其他": 0
+      },
+      "other_parties_detail": {},
+      "source_note": "CEC最終計票統計（應選30席，國民黨單獨過半）。"
+    },
+    {
+      "id": "PEN",
+      "name_zh": "澎湖縣",
+      "tier": "縣",
+      "region_group": "離島",
+      "total_seats": 19,
+      "largest_party": "無黨籍",
+      "party_seats": {
+        "國民黨": 2,
+        "民進黨": 4,
+        "民眾黨": 0,
+        "無黨籍": 13,
+        "其他": 0
+      },
+      "other_parties_detail": {},
+      "source_note": "CEC最終計票統計（應選19席，無黨籍席次過半）。"
+    },
+    {
+      "id": "KIN",
+      "name_zh": "金門縣",
+      "tier": "縣",
+      "region_group": "離島",
+      "total_seats": 19,
+      "largest_party": "無黨籍",
+      "party_seats": {
+        "國民黨": 4,
+        "民進黨": 1,
+        "民眾黨": 1,
+        "無黨籍": 13,
+        "其他": 0
+      },
+      "other_parties_detail": {},
+      "source_note": "CEC最終計票統計（應選19席，無黨籍席次過半）。"
+    },
+    {
+      "id": "LIE",
+      "name_zh": "連江縣",
+      "tier": "縣",
+      "region_group": "離島",
+      "total_seats": 9,
+      "largest_party": "國民黨",
+      "party_seats": {
+        "國民黨": 5,
+        "民進黨": 0,
+        "民眾黨": 0,
+        "無黨籍": 4,
+        "其他": 0
+      },
+      "other_parties_detail": {},
+      "source_note": "CEC最終計票統計（應選9席，國民黨單獨過半）。"
+    }
+  ]
+}
